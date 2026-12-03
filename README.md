@@ -1,4 +1,4 @@
-# Premium Full-Stack Developer Portfolio
+# Full-Stack Developer Portfolio
 
 A single-page, responsive portfolio built with React and Vite. The visual direction is a light editorial system with an original CSS-rendered glass/orbital hero artwork, refined typography, translucent surfaces, and restrained motion.
 
